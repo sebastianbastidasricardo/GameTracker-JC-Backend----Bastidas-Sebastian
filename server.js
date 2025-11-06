@@ -15,7 +15,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Routes
 app.use('/api/juegos', require('./routes/juegos'));
-app.use('/api/reseñas', require('./routes/reseñas'));
+app.use('/api/reviews', require('./routes/reseñas'));
 
 // Health check
 app.get('/api/health', (req, res) => {
