@@ -13,6 +13,9 @@ app.use(cors({
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Página principal
+app.get('/', (req, res) => res.send(require('./views/inicio')));
+
 // Routes
 app.use('/api/juegos', require('./routes/juegos'));
 app.use('/api/reviews', require('./routes/reseñas'));
