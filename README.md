@@ -2,6 +2,16 @@
 
 API RESTful para la gestión de biblioteca personal de videojuegos.
 
+## 🌐 Demo
+
+- **API:** [game-tracker-jc-backend-bastidas-se.vercel.app](https://game-tracker-jc-backend-bastidas-se.vercel.app)
+- **Aplicación:** [game-tracker-jc-frotend-bastidas-se.vercel.app](https://game-tracker-jc-frotend-bastidas-se.vercel.app)
+- **Repositorio del frontend:** [GameTracker Frontend](https://github.com/sebastianbastidasricardo/GameTracker-JC-Frotend---Bastidas-Sebastian)
+
+## 📸 Captura
+
+![Página principal de la API](docs/api.png)
+
 ## 🚀 Instalación
 
 ```bash
@@ -14,7 +24,7 @@ Crea un archivo `.env` con las siguientes variables:
 
 ```
 PORT=5000
-MONGODB_URI=mongodb+srv://jacobogarcesoquendo:aFJzVMGN3o7fA38A@cluster0.mqwbn.mongodb.net/sebastianbastidasricardo
+MONGODB_URI=mongodb+srv://<usuario>:<clave>@<cluster>.mongodb.net/<base>
 CORS_ORIGIN=http://localhost:3000
 ```
 
@@ -30,6 +40,9 @@ npm start
 
 ## 📡 Endpoints
 
+### Estado
+- `GET /api/health` - Comprobar que la API está activa
+
 ### Juegos
 - `GET /api/juegos` - Obtener todos los juegos
 - `GET /api/juegos/:id` - Obtener un juego específico
@@ -38,12 +51,12 @@ npm start
 - `DELETE /api/juegos/:id` - Eliminar juego
 
 ### Reseñas
-- `GET /api/reseñas` - Obtener todas las reseñas
-- `GET /api/reseñas/juego/:juegoId` - Reseñas de un juego
-- `GET /api/reseñas/:id` - Obtener reseña específica
-- `POST /api/reseñas` - Crear nueva reseña
-- `PUT /api/reseñas/:id` - Actualizar reseña
-- `DELETE /api/reseñas/:id` - Eliminar reseña
+- `GET /api/reviews` - Obtener todas las reseñas
+- `GET /api/reviews/juego/:juegoId` - Reseñas de un juego
+- `GET /api/reviews/:id` - Obtener reseña específica
+- `POST /api/reviews` - Crear nueva reseña
+- `PUT /api/reviews/:id` - Actualizar reseña
+- `DELETE /api/reviews/:id` - Eliminar reseña
 
 ## 🛠️ Tecnologías
 
